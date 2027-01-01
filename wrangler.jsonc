@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "homepage",
+  "compatibility_date": "2026-12-22",
+  // No "routes": the malpiszon.net hostname is managed outside this repo, in Terraform.
+  "assets": {
+    "directory": "./public",
+  },
+}
